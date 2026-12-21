@@ -1,0 +1,1 @@
+{"agentName":"相亲军师","agentDesc":"相亲、初次见面时的实时对话军师：安静听对方说话，把一句可直接说出口的回复建议显示在镜片上。支持商务、幽默、心动三种风格。","pages":["pages/realtime/index"],"permissions":["RECORD_AUDIO","INTERNET"],"window":{"navigationBarTitleText":"相亲军师","viewport":{"width":"device-width"}}}

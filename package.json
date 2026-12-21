@@ -1,0 +1,13 @@
+{
+  "name": "xiangqin-aiui-aix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rokid AIUI 相亲军师：AIUI 全向拾音 → 自建豆包 ASR WebSocket → 自建相亲 agent → 单绿 HUD 建议",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "license": "MIT"
+}

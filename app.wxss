@@ -1,0 +1,11 @@
+/* 共享设计 Token：Rokid AIUI 单绿（Monochrome-Green）规范。
+   所有颜色来自同一绿色通道的不同亮度；纯黑是透明底，不要用大块不透明底色。 */
+:root {
+  --xq-primary: #40ff5e;
+  --xq-primary-72: rgba(64, 255, 94, 0.72);
+  --xq-primary-48: rgba(64, 255, 94, 0.48);
+  --xq-primary-24: rgba(64, 255, 94, 0.24);
+  --xq-primary-12: rgba(64, 255, 94, 0.12);
+  --xq-primary-06: rgba(64, 255, 94, 0.06);
+  --xq-bg: #000000;
+}

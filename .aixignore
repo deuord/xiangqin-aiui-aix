@@ -1,0 +1,12 @@
+node_modules/
+.git/
+.gitignore
+.DS_Store
+*.aix
+.aix/
+dist/
+coverage/
+test/
+scripts/
+README.md
+docs/
